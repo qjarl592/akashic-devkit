@@ -11,7 +11,7 @@ Akashic DevKit is a monorepo project designed to help you build your own compone
 ## Getting Started
 
 ### 1. Fork and Clone
-Fork this repository and clone it to your local
+Fork this repository and clone it to your local.
 
 ### 2. Install Dependencies
 ```bash
